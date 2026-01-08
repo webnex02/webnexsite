@@ -1,0 +1,136 @@
+.testimonial-section {
+  padding: 80px 10%;
+  background: linear-gradient(180deg, #020617, #0f172a);
+  color: #fff;
+  text-align: center;
+}
+
+.testimonial-section h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.testimonial-section h2 span {
+  color: #38bdf8;
+}
+
+/* FORM */
+.review-form {
+  max-width: 500px;
+  margin: 0 auto 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.review-form input,
+.review-form textarea {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.review-form textarea {
+  resize: none;
+  height: 100px;
+}
+
+.review-form button {
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  background: #38bdf8;
+  color: #020617;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.review-form button:hover {
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.5);
+}
+
+/* STAR RATING */
+.star-rating {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.star {
+  color: #334155;
+}
+
+.star.active {
+  color: #38bdf8;
+}
+
+/* REVIEWS */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.testimonial-card {
+  background: rgba(15, 23, 42, 0.95);
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  transition: 0.3s;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(56, 189, 248, 0.25);
+}
+
+.testimonial-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cbd5f5;
+  margin-bottom: 12px;
+}
+
+/* Rating stars */
+.rating-display span {
+  color: #38bdf8;
+  font-size: 16px;
+}
+
+/* Name */
+.testimonial-card h4 {
+  margin-top: 8px;
+  font-size: 15px;
+  color: #38bdf8;
+}
+
+/* Role */
+.testimonial-card span {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.see-more-wrapper {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.see-more-btn {
+  padding: 12px 30px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.see-more-btn:hover {
+  background: #444;
+}
